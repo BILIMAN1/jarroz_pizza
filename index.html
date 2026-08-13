@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Los Jarros Pizza Tonalá</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#006b2b",
+                      "error": "#ba1a1a",
+                      "primary": "#af2900",
+                      "tertiary-fixed-dim": "#7eda8b",
+                      "primary-fixed-dim": "#ffb4a2",
+                      "on-tertiary-container": "#f7fff2",
+                      "on-background": "#1a1c1c",
+                      "on-error": "#ffffff",
+                      "secondary-container": "#fdcc22",
+                      "on-tertiary-fixed-variant": "#00531f",
+                      "on-primary-fixed-variant": "#891e00",
+                      "on-tertiary-fixed": "#002108",
+                      "secondary": "#745b00",
+                      "outline-variant": "#e4beb5",
+                      "surface-container-high": "#e8e8e8",
+                      "tertiary-fixed": "#9af7a4",
+                      "on-primary-fixed": "#3c0800",
+                      "outline": "#8f7068",
+                      "on-secondary-container": "#6e5700",
+                      "tertiary-container": "#278540",
+                      "inverse-surface": "#2f3131",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-variant": "#e2e2e2",
+                      "surface-tint": "#b32a00",
+                      "on-surface-variant": "#5b403a",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-secondary-fixed": "#241a00",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#f0c110",
+                      "surface-bright": "#f9f9f9",
+                      "surface-container": "#eeeeee",
+                      "inverse-primary": "#ffb4a2",
+                      "on-secondary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#f3f3f3",
+                      "background": "#f9f9f9",
+                      "surface-dim": "#dadada",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-container": "#fffbff",
+                      "surface": "#f9f9f9",
+                      "primary-fixed": "#ffdbd2",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#584400",
+                      "primary-container": "#d63c10",
+                      "secondary-fixed": "#ffe08b",
+                      "on-primary": "#ffffff",
+                      "on-surface": "#1a1c1c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "80px",
+                      "lg": "48px",
+                      "md": "24px",
+                      "base": "8px",
+                      "xs": "4px",
+                      "margin-mobile": "16px",
+                      "container-max": "1440px",
+                      "sm": "12px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Anton"],
+                      "display": ["Anton"],
+                      "headline-lg-mobile": ["Anton"],
+                      "headline-sm": ["Anton"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Anton"],
+                      "label-bold": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "display": ["80px", {"lineHeight": "90px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["36px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                      "label-bold": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom thick borders for high-contrast look */
+        .border-thick {
+            border-width: 3px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar (From JSON) -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-on-background border-b-2 border-on-background dark:border-outline-variant">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-md">
+<a class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed-dim uppercase tracking-tighter" href="index.html">
+                    Los Jarros Pizza
+                </a>
+<div class="hidden lg:flex items-center gap-xs bg-secondary-container text-on-secondary-container border-2 border-on-background rounded-full px-sm py-xs">
+<span class="w-2 h-2 rounded-full bg-tertiary" id="estado-dot"></span>
+<span class="font-label-bold text-label-bold" id="estado-texto" aria-live="polite">Abierto · cierra 9:45 PM</span>
+</div>
+<!-- Mantiene bg-error/bg-tertiary en el HTML para que el JIT de Tailwind CDN las genere -->
+<span class="hidden bg-error bg-tertiary" aria-hidden="true"></span>
+</div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="text-on-surface dark:text-surface-variant font-label-bold text-label-bold hover:text-primary hover:bg-secondary-container/10 transition-colors duration-200 px-2 py-1" href="menu.html">Menú</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold text-label-bold hover:text-primary hover:bg-secondary-container/10 transition-colors duration-200 px-2 py-1" href="#promos">Promos</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold text-label-bold hover:text-primary hover:bg-secondary-container/10 transition-colors duration-200 px-2 py-1" href="#contacto">Contacto</a>
+</nav>
+<div class="flex items-center gap-md">
+<a class="font-label-bold text-label-bold text-on-surface bg-secondary-container px-3 py-1 border-2 border-on-background rounded-full hover:bg-secondary-fixed-dim transition-colors" href="tel:+523336807266">Llama para pedir: 33 3680 7266</a>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-[90px]">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-gutter max-w-container-max mx-auto py-lg md:py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-center">
+<div class="flex flex-col gap-md items-center text-center">
+<h1 class="font-display text-display text-on-background uppercase tracking-tight">
+                        Una pizza de <span class="bg-secondary-container px-2">buen sabor</span> mm...
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Tradición familiar horneada a la perfección. Ingredientes frescos, masa crujiente y mucho queso. Llámanos para ordenar.
+                    </p>
+<div class="flex flex-wrap gap-md mt-sm">
+<a class="bg-primary text-on-primary font-label-bold text-label-bold px-lg py-sm border-2 border-on-background hover:-translate-y-1 transition-transform" href="tel:+523336807266">
+                            Llamar ahora: 33 3680 7266
+                        </a>
+<a class="bg-surface text-on-background font-label-bold text-label-bold px-lg py-sm border-2 border-on-background hover:bg-surface-variant transition-colors" href="menu.html">
+                            Ver menú
+                        </a>
+</div>
+</div>
+<div class="relative w-full h-[400px] md:h-[600px] rounded-t-full border-thick border-on-background overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A striking, high-contrast hero image of a large, perfectly baked pizza sitting on a rustic wooden board. The pizza features a thick, golden-brown crust, vibrant red tomato sauce, bubbling melted white mozzarella, and fresh green basil leaves. The lighting is warm and directional, casting bold shadows that emphasize the texture of the ingredients. The background is a vibrant, slightly blurred solid terracotta color, matching a modern, festive, and approachable local pizzeria aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIwENkLPuLxO3Ie4yhsdpYQaFdjgXXbpy-RyEkzrioW1Zf5N-IgmxLp4vPzT1I6L5BtYfvPgDip7w7-sWreajkq6K73oqaqYlZsz1teKIFiAg7C0vbwD6s1zNBbSzXNGzmscYhoULGRT-eyD6UrCvrTPhvdIpzVvab9Diza62lyA_8B_XVWDYv5BHR6WEIkWT9_NiKSD-ubHgNhNHs09jVRjiS5MX2Ie786HqPhCAqdxe9hQwBAiH4">
+</div>
+</div>
+</section>
+<!-- Value Props Strip -->
+<section class="bg-secondary-container border-y-thick border-on-background py-md px-margin-mobile md:px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-lg text-center">
+<div class="flex flex-col items-center gap-xs">
+<span class="material-symbols-outlined text-4xl text-on-background" style="font-size: 48px;">local_shipping</span>
+<h3 class="font-headline-sm text-headline-sm uppercase">Entrega a domicilio</h3>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<span class="material-symbols-outlined text-4xl text-on-background" style="font-size: 48px;">local_pizza</span>
+<h3 class="font-headline-sm text-headline-sm uppercase">5 ingredientes incluidos</h3>
+</div>
+<div class="flex flex-col items-center gap-xs">
+<span class="material-symbols-outlined text-4xl text-on-background" style="font-size: 48px;">workspace_premium</span>
+<h3 class="font-headline-sm text-headline-sm uppercase">Orilla rellena de queso</h3>
+</div>
+</div>
+</section>
+<!-- Los más pedidos -->
+<section class="py-xl px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-lg border-b-thick border-on-background pb-sm justify-center">
+<h2 class="font-headline-md text-headline-md uppercase bg-primary text-on-primary px-sm inline-block">Los más pedidos</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Card 1 -->
+<article class="bg-surface border-thick border-on-background rounded-lg overflow-hidden flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 w-full border-b-thick border-on-background relative">
+<span class="absolute top-sm right-sm bg-tertiary text-on-tertiary font-label-bold text-label-bold px-2 py-1 rounded-full border-2 border-on-background z-10">Más Vendida</span>
+<img class="w-full h-full object-cover" data-alt="A bold, high-contrast overhead shot of a classic Pepperoni pizza cut into 8 slices. The pizza sits on a bright, solid-colored yellow background to emphasize the vibrant red pepperoni slices and glistening melted cheese. The lighting is strong and studio-quality, ensuring maximum appetite appeal with deep shadows framing the edges of the pizza, aligning with a high-energy, modern pizzeria style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL0WwHw-rJC6-9VLDG-x2_6j0Yund0yTUX4ewJ4Ulwq-eQEtyfvdl6OXCLOYczj0ComI67hiKTx5oDc051byIPFP9DVez4RzossV7Gk9hvJyE8Y10srxOauV6dJO82uYpob_WKn2Rc_OjLVvhGqakl34J-6xsmSgsM0BvMXO8G0XdRp2LxsHtbvmu9tGKBUkTVj7vNCk1APQBrod1xvfKuau2kOWYwxQGUJjOoArUd57oP7Cj7zmbV">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="bg-primary text-on-primary px-2 mb-sm inline-block w-max">
+<h3 class="font-headline-sm text-headline-sm">La Clásica</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex-grow">Pepperoni, doble queso mozzarella y nuestra salsa secreta de tomate.</p>
+<div class="mt-md flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-primary">$180</span>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface border-thick border-on-background rounded-lg overflow-hidden flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 w-full border-b-thick border-on-background relative">
+<img class="w-full h-full object-cover" data-alt="A bold, high-contrast close-up shot of a Hawaiian pizza loaded with large chunks of golden pineapple and thick-cut ham. The pizza is placed on a solid, vibrant teal background. The lighting highlights the glossy finish of the melted cheese and the caramelized edges of the pineapple, creating a festive, highly saturated, and modern aesthetic perfect for a bold local brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwAhsE0TE-meCOBFMeg8jpSJo7D8Z4uV4VI1e926TvZIm1dBPxHzDojCLfLOvdG8r1v_UeiWYtAIdth-8gk2S7snwXwKfW1AgQCRXv_OqdUlLEfFpy6diIKBYG8okvtLSOMYyQBnbH1I9V75C6FXm59sJgeLkKlArYPlc9SOAh_qJC-8f9xiXdZrUX0gb2s76Y752rB4bM2yd8HjFzPj0QhVEzcZXzHOuLYNN7qXa0K64Pl_navR43">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="bg-tertiary text-on-tertiary px-2 mb-sm inline-block w-max">
+<h3 class="font-headline-sm text-headline-sm">Hawaiana</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex-grow">Jamón horneado, piña dulce en trozos grandes y queso mozzarella.</p>
+<div class="mt-md flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-primary">$195</span>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface border-thick border-on-background rounded-lg overflow-hidden flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 w-full border-b-thick border-on-background relative">
+<span class="absolute top-sm right-sm bg-primary text-on-primary font-label-bold text-label-bold px-2 py-1 rounded-full border-2 border-on-background z-10">Spicy</span>
+<img class="w-full h-full object-cover" data-alt="A dynamic, angled photograph of a Mexican-style pizza generously topped with spicy jalapeño slices, ground beef, chorizo, and onions. The background is a vivid solid orange, enhancing the spicy, vibrant mood. Thick, solid lighting casts pronounced shadows, giving the food a bold, graphic look that aligns with a festive and modern high-contrast design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoEbHmuPTq1BbprzJeayzS3zMnU9B2KMy_eXPOqxL0F1JK4xg0PPBYCgDyD_COkwea5VgQWO4lXxvgA8HM1kW8nnPBgZ6ulHGjAptNOVNpMZOmi6NMY0vMl-po9njhHOaBl8xhqTFuhuQxRdWehmUn98sWYCE8aY6OKKMGYILHgJsyooAlbKvJd-FZm4aCkpKSiStUMhIX5ZKGUO5omtzB-bMv8SOh_frig1v_OpVx1H2UUlryE3He">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="bg-secondary text-on-secondary px-2 mb-sm inline-block w-max">
+<h3 class="font-headline-sm text-headline-sm">La Mexicana</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex-grow">Chorizo, jalapeño, cebolla morada y frijoles refritos.</p>
+<div class="mt-md flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-primary">$210</span>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface border-thick border-on-background rounded-lg overflow-hidden flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 w-full border-b-thick border-on-background relative">
+<img class="w-full h-full object-cover" data-alt="A vivid, overhead view of a vegetarian pizza covered in fresh bell peppers, black olives, mushrooms, and cherry tomatoes. The pizza rests on a bright, stark white background. The intense lighting saturates the colors of the vegetables, producing a fresh, high-contrast, and clean visual style that fits a bold and contemporary pizzeria brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB26CxH5V2OUGJM_oLgbl6pmpT6rVL8RhEnu9KM3csi5KKyn-yw4IE0olWr2vIjgGNktFZmoP5tEWtYRFj-sV8bedji-se6QZAyznp90n2H8vMeFWPoeNJIQj3O6dzMitgdwCS9pZBfacQdFTzoil1NVBoLmoaAsgo4dlat_z83XhMCFsT_RRyIoCjq3Fg0Fqa5GcRtfNDqrF4weXc7zvlo-TPVDvvB5pm6z8JPq2LbsLtrv8feCohk">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="bg-tertiary-container text-on-tertiary-container px-2 mb-sm inline-block w-max">
+<h3 class="font-headline-sm text-headline-sm">Vegetariana</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex-grow">Pimientos, champiñones, aceitunas negras y cebolla fresca.</p>
+<div class="mt-md flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-primary">$190</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Arma tu pizza Banner -->
+<section class="px-margin-mobile md:px-gutter py-xl scroll-mt-[90px]" id="promos">
+<div class="max-w-container-max mx-auto bg-primary text-on-primary rounded-xl border-thick border-on-background overflow-hidden relative">
+<div class="grid grid-cols-1 md:grid-cols-2 relative z-10">
+<div class="p-lg md:p-xl flex flex-col justify-center gap-md items-center text-center">
+<h2 class="font-display text-display uppercase leading-none">Arma tu pizza a tu gusto</h2>
+<p class="font-body-lg text-body-lg text-on-primary">Elige tu masa, tus ingredientes favoritos y nosotros la horneamos a la perfección.</p>
+<a class="bg-secondary-container text-on-secondary-container font-label-bold text-label-bold px-lg py-sm border-2 border-on-background w-max mt-sm hover:scale-105 transition-transform block text-center" href="tel:+523336807266">
+                            Llámanos para pedir
+                        </a>
+</div>
+<div class="h-64 md:h-auto bg-tertiary relative border-l-thick border-on-background">
+<img class="w-full h-full object-cover" data-alt="A striking graphic composition showing various fresh pizza ingredients like sliced pepperoni, whole tomatoes, basil leaves, and blocks of cheese mid-air, falling towards a pizza dough. The background is a solid, highly saturated green color. The lighting is sharp and dynamic, freezing the motion and highlighting the texture of each ingredient in a bold, festive, high-contrast modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcf5f9rkNQ-Obrxic_Vgjvmfs9tOVaSg0P-VOig_SzwaaqbMtiLwpp4pfZPzX1I1sdNaTiyyJhRljgapbk1lu0OFgI9vwwlQ7K4eJYNEWXsK-Zz5GpOWeD-CWW7g7Hv0ZJTvtp48UxoBfjA6wNs8ru7Z4UrNP-XeKsCArfbffkOEUJ6ORWDCZlxLOZRlLfFgnBN3zWZxP9v1DvVxB7fTYT7FKddoBcKyzZsd9Uv4ev_bbgw8Iwzd4L">
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (From JSON) -->
+<footer class="bg-on-background dark:bg-surface-container-lowest text-secondary-fixed dark:text-secondary w-full mt-xl border-t-thick border-surface-variant scroll-mt-[90px]" id="contacto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-gutter py-lg max-w-container-max mx-auto text-center">
+<div class="flex flex-col gap-sm">
+<div class="font-headline-md text-secondary-fixed uppercase tracking-tighter">Los Jarros Pizza</div>
+<p class="font-body-sm text-body-sm text-surface-container-low opacity-80">El sabor de la tradición.</p>
+<div class="flex gap-sm mt-sm justify-center">
+<span class="material-symbols-outlined text-secondary-fixed hover:text-secondary-container cursor-pointer">local_pizza</span>
+<span class="material-symbols-outlined text-secondary-fixed hover:text-secondary-container cursor-pointer">storefront</span>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-bold text-label-bold text-secondary-fixed uppercase mb-xs">Información</h4>
+<a class="font-body-sm text-body-sm text-surface-container-low opacity-80 hover:opacity-100 hover:text-secondary-container transition-colors" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Los+Jarros%2C+Av.+Malec%C3%B3n+61-A%2C+Plaza+Camichines%2C+Tonal%C3%A1%2C+Jalisco" rel="noopener noreferrer" target="_blank">Ubicación</a>
+<span class="font-body-sm text-body-sm text-surface-container-low opacity-80">Horarios: 1:00 PM - 9:45 PM</span>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-bold text-label-bold text-secondary-fixed uppercase mb-xs">Encuéntranos</h4>
+<a class="font-body-sm text-body-sm text-surface-container-low opacity-80 mb-xs hover:opacity-100 hover:text-secondary-container transition-colors underline" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Los+Jarros%2C+Av.+Malec%C3%B3n+61-A%2C+Plaza+Camichines%2C+Tonal%C3%A1%2C+Jalisco" rel="noopener noreferrer" target="_blank">Av. Malecón 61-A, Plaza Camichines, Tonalá, Jalisco</a>
+<div class="w-full h-48 border-2 border-secondary-fixed rounded bg-surface-container overflow-hidden">
+<iframe class="w-full h-full border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pizza%20Los%20Jarros%2C%20Av.%20Malec%C3%B3n%2061-A%2C%20Tonal%C3%A1%2C%20Jalisco&amp;z=16&amp;output=embed" title="Ubicación de Los Jarros Pizza en Tonalá, Jalisco"></iframe>
+</div>
+<a class="font-label-bold text-label-bold text-on-secondary-container bg-secondary-container px-3 py-2 border-2 border-secondary-fixed rounded text-center mt-xs hover:bg-secondary-fixed-dim transition-colors" href="https://www.google.com/maps/dir/?api=1&amp;destination=Pizza+Los+Jarros%2C+Av.+Malec%C3%B3n+61-A%2C+Tonal%C3%A1%2C+Jalisco" rel="noopener noreferrer" target="_blank">Cómo llegar</a>
+</div>
+</div>
+<div class="px-margin-mobile md:px-gutter py-md max-w-container-max mx-auto border-t border-surface-variant/30">
+<p class="font-body-sm text-body-sm text-surface-container-low opacity-60 text-center">
+                © 2024 Los Jarros Pizza Tonalá. El sabor de la tradición.
+            </p>
+</div>
+</footer>
+<script>
+    // Horario de la pizzería: 1:00 PM - 9:45 PM (hora de Tonalá, Jalisco).
+    // El punto se pinta verde si está abierto y rojo si está cerrado.
+    (function () {
+        var ABRE = 13 * 60;          // 1:00 PM
+        var CIERRA = 21 * 60 + 45;   // 9:45 PM
+
+        var dot = document.getElementById('estado-dot');
+        var texto = document.getElementById('estado-texto');
+        if (!dot || !texto) return;
+
+        // Usa la hora local de Jalisco, no la del visitante.
+        function minutosEnTonala() {
+            var partes = new Intl.DateTimeFormat('es-MX', {
+                timeZone: 'America/Mexico_City',
+                hour: '2-digit',
+                minute: '2-digit',
+                hour12: false
+            }).formatToParts(new Date());
+
+            var h = 0, m = 0;
+            partes.forEach(function (p) {
+                if (p.type === 'hour') h = parseInt(p.value, 10) % 24;
+                if (p.type === 'minute') m = parseInt(p.value, 10);
+            });
+            return h * 60 + m;
+        }
+
+        function actualizarEstado() {
+            var ahora = minutosEnTonala();
+            var abierto = ahora >= ABRE && ahora < CIERRA;
+
+            dot.classList.toggle('bg-tertiary', abierto);
+            dot.classList.toggle('bg-error', !abierto);
+            texto.textContent = abierto
+                ? 'Abierto · cierra 9:45 PM'
+                : 'Cerrado · abre 1:00 PM';
+        }
+
+        actualizarEstado();
+        setInterval(actualizarEstado, 60000);
+    })();
+</script>
+</body></html>

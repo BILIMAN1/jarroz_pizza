@@ -1,0 +1,531 @@
+<!DOCTYPE html><html class="light" lang="es" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Menú - Los Jarros Pizza</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#006b2b",
+                    "error": "#ba1a1a",
+                    "primary": "#af2900",
+                    "tertiary-fixed-dim": "#7eda8b",
+                    "primary-fixed-dim": "#ffb4a2",
+                    "on-tertiary-container": "#f7fff2",
+                    "on-background": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#fdcc22",
+                    "on-tertiary-fixed-variant": "#00531f",
+                    "on-primary-fixed-variant": "#891e00",
+                    "on-tertiary-fixed": "#002108",
+                    "secondary": "#745b00",
+                    "outline-variant": "#e4beb5",
+                    "surface-container-high": "#e8e8e8",
+                    "tertiary-fixed": "#9af7a4",
+                    "on-primary-fixed": "#3c0800",
+                    "outline": "#8f7068",
+                    "on-secondary-container": "#6e5700",
+                    "tertiary-container": "#278540",
+                    "inverse-surface": "#2f3131",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "surface-tint": "#b32a00",
+                    "on-surface-variant": "#5b403a",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-secondary-fixed": "#241a00",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#f0c110",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container": "#eeeeee",
+                    "inverse-primary": "#ffb4a2",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f3f3f3",
+                    "background": "#f9f9f9",
+                    "surface-dim": "#dadada",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-container": "#fffbff",
+                    "surface": "#f9f9f9",
+                    "primary-fixed": "#ffdbd2",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-secondary-fixed-variant": "#584400",
+                    "primary-container": "#d63c10",
+                    "secondary-fixed": "#ffe08b",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1a1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "lg": "48px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "margin-mobile": "16px",
+                    "container-max": "1440px",
+                    "sm": "12px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Anton"],
+                    "display": ["Anton"],
+                    "headline-lg-mobile": ["Anton"],
+                    "headline-sm": ["Anton"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Anton"],
+                    "label-bold": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "display": ["80px", {"lineHeight": "90px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Custom scrollbar for sidebar */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: theme('colors.surface-variant');
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pt-[72px]">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-on-background fixed top-0 w-full z-50 border-b-2 border-on-background dark:border-outline-variant flat no shadows flex justify-between items-center px-margin-mobile md:px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-md">
+<a class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed-dim uppercase tracking-tighter" href="index.html">Los Jarros Pizza</a>
+<!-- Desktop Navigation Links -->
+<div class="hidden md:flex items-center gap-sm">
+<a class="text-primary dark:text-secondary-container border-b-2 border-primary dark:border-secondary-container pb-1 hover:bg-secondary-container/10 transition-colors duration-200 px-2" href="menu.html">
+<span class="font-label-bold text-label-bold">Menú</span>
+</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold hover:text-primary hover:bg-secondary-container/10 transition-colors duration-200 px-2 py-1" href="index.html">
+<span class="font-label-bold text-label-bold">Inicio</span>
+</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold hover:text-primary hover:bg-secondary-container/10 transition-colors duration-200 px-2 py-1" href="index.html#promos">
+<span class="font-label-bold text-label-bold">Promos</span>
+</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold hover:text-primary hover:bg-secondary-container/10 transition-colors duration-200 px-2 py-1" href="index.html#contacto">
+<span class="font-label-bold text-label-bold">Contacto</span>
+</a>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<div class="hidden lg:flex flex-col items-end mr-sm">
+<span class="font-label-bold text-label-bold text-on-surface-variant">Llamar para pedir</span>
+<a class="font-body-md font-bold text-primary hover:underline" href="tel:+523336807266">3336807266</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-xs text-on-background hover:bg-surface-variant rounded-lg">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Layout -->
+<div class="flex-1 max-w-container-max mx-auto w-full flex flex-col lg:flex-row">
+<!-- SideNavBar (Sticky Left) -->
+<aside class="hidden lg:flex flex-col p-md gap-base bg-surface-container dark:bg-surface-container-high h-[calc(100vh-72px)] sticky top-[72px] w-64 border-r-2 border-on-background dark:border-outline flat no shadows overflow-y-auto custom-scrollbar shrink-0">
+<div class="flex flex-col items-center mb-md pb-md border-b-2 border-on-surface-variant/20">
+<div class="w-32 h-32 rounded-full border-4 border-primary bg-secondary-container mb-sm mx-auto shrink-0 flex items-center justify-center overflow-hidden">
+<img alt="Mascota Jarro de Barro de Los Jarros Pizza" class="w-[95%] h-[95%] object-contain" height="493" src="assets/mascota.png" width="506">
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary text-center w-full">Categorías</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center w-full mt-xs">Explora nuestro sabor</p>
+</div>
+<nav class="flex flex-col gap-xs flex-1">
+<a class="bg-secondary-container text-on-secondary-container border-2 border-on-background rounded-lg hover:translate-x-1 transition-transform duration-200 flex items-center gap-sm p-sm active:ring-2 active:ring-primary" href="#pizzas">
+<span class="material-symbols-outlined" data-icon="local_pizza">local_pizza</span>
+<span class="font-label-bold text-label-bold">Pizzas</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary p-2 hover:translate-x-1 transition-transform duration-200 flex items-center gap-sm rounded-lg active:ring-2 active:ring-primary" href="#calzone">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-label-bold text-label-bold">Calzoné</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary p-2 hover:translate-x-1 transition-transform duration-200 flex items-center gap-sm rounded-lg active:ring-2 active:ring-primary" href="#snacks">
+<span class="material-symbols-outlined" data-icon="fastfood">fastfood</span>
+<span class="font-label-bold text-label-bold">Snacks</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary p-2 hover:translate-x-1 transition-transform duration-200 flex items-center gap-sm rounded-lg active:ring-2 active:ring-primary" href="#pastas">
+<span class="material-symbols-outlined" data-icon="ramen_dining">ramen_dining</span>
+<span class="font-label-bold text-label-bold">Pastas</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary p-2 hover:translate-x-1 transition-transform duration-200 flex items-center gap-sm rounded-lg active:ring-2 active:ring-primary" href="#bebidas">
+<span class="material-symbols-outlined" data-icon="local_drink">local_drink</span>
+<span class="font-label-bold text-label-bold">Bebidas</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary p-2 hover:translate-x-1 transition-transform duration-200 flex items-center gap-sm rounded-lg active:ring-2 active:ring-primary" href="#extras">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-label-bold text-label-bold">Extras</span>
+</a>
+</nav>
+<div class="mt-auto pt-md text-center">
+<p class="font-label-bold text-label-bold text-on-surface-variant mb-xs">Llamar para pedir</p>
+<a class="block w-full bg-primary text-on-primary font-label-bold text-label-bold py-sm rounded-lg border-2 border-on-background shadow-[4px_4px_0px_0px_rgba(26,28,28,1)] hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-[2px_2px_0px_0px_rgba(26,28,28,1)] active:shadow-none active:translate-y-[4px] active:translate-x-[4px] transition-all" href="tel:+523336807266">3336807266</a>
+</div>
+</aside>
+<!-- Right Content Area (Menu Grid) -->
+<main class="flex-1 p-margin-mobile md:p-md lg:p-lg overflow-x-hidden">
+<!-- Category: Pizzas -->
+<section class="mb-xl scroll-mt-24" id="pizzas">
+<div class="mb-lg relative inline-block mx-auto block">
+<div class="absolute inset-0 bg-secondary-container top-1/2 -translate-y-1/2 h-[120%] -z-10 rounded-sm -skew-x-6 w-[110%] -left-[5%] border-2 border-on-background"></div>
+<h2 class="font-headline-md text-headline-md text-on-background relative z-10 px-sm text-center">Pizzas</h2>
+<p class="font-body-sm text-on-surface-variant mt-2 px-sm text-center italic">5 ingredientes incluidos</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-lg justify-items-center">
+<!-- Pizza Sizes -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Chica</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$100</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">4 rebanadas</p>
+</div>
+</div>
+<!-- Pizza Size 2 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Mediana</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$160</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">8 rebanadas</p>
+</div>
+</div>
+<!-- Pizza Size 3 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Grande</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$180</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">12 rebanadas</p>
+</div>
+</div>
+<!-- Pizza Size 4 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Familiar</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$210</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">12 rebanadas más grandes</p>
+</div>
+</div>
+<!-- Pizza Size 5 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Extra Grande</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$270</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">16 rebanadas</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Calzone -->
+<section class="mb-xl scroll-mt-24" id="calzone">
+<div class="mb-lg relative inline-block mx-auto block">
+<div class="absolute inset-0 bg-tertiary-fixed-dim top-1/2 -translate-y-1/2 h-[120%] -z-10 rounded-sm -skew-x-6 w-[110%] -left-[5%] border-2 border-on-background"></div>
+<h2 class="font-headline-md text-headline-md text-on-background relative z-10 px-sm text-center">Calzoné</h2>
+<p class="font-body-sm text-on-surface-variant mt-2 px-sm text-center italic">3 ingredientes</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-lg justify-items-center">
+<!-- Calzone Sizes -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Chico</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$100</span>
+</div>
+</div>
+</div>
+<!-- Size 2 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Mediano</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$160</span>
+</div>
+</div>
+</div>
+<!-- Size 3 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Grande</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$180</span>
+</div>
+</div>
+</div>
+<!-- Size 4 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Familiar</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$210</span>
+</div>
+</div>
+</div>
+<!-- Size 5 -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-col group hover:shadow-[8px_8px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-md flex flex-col flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-background leading-tight">Extra Grande</h3>
+<span class="font-headline-sm text-headline-sm text-primary ml-sm">$270</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Snacks -->
+<section class="mb-xl scroll-mt-24" id="snacks">
+<div class="mb-lg relative inline-block mx-auto block">
+<div class="absolute inset-0 bg-primary-fixed-dim top-1/2 -translate-y-1/2 h-[120%] -z-10 rounded-sm -skew-x-6 w-[110%] -left-[5%] border-2 border-on-background"></div>
+<h2 class="font-headline-md text-headline-md text-on-background relative z-10 px-sm text-center">Snacks</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-lg justify-items-center">
+<!-- Snack Cards -->
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Papas a la francesa</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$40</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Papas tipo gajo</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$45</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Hamburguesa clásica</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$55</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Pan de ajo</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$70</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Boneless</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$150</span>
+</div>
+<p class="font-body-sm text-[12px] leading-snug text-on-surface-variant mt-1">BBQ o búfalo</p>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Costillitas BBQ</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$150</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Alitas (9 pzas)</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$120</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Alitas (12 pzas)</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$150</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Pastas -->
+<section class="mb-xl scroll-mt-24" id="pastas">
+<div class="mb-lg relative inline-block mx-auto block">
+<div class="absolute inset-0 bg-secondary-fixed top-1/2 -translate-y-1/2 h-[120%] -z-10 rounded-sm -skew-x-6 w-[110%] -left-[5%] border-2 border-on-background"></div>
+<h2 class="font-headline-md text-headline-md text-on-background relative z-10 px-sm text-center">Pastas</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-lg justify-items-center">
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Lasaña</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$100</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Bebidas -->
+<section class="mb-xl scroll-mt-24" id="bebidas">
+<div class="mb-lg relative inline-block mx-auto block">
+<div class="absolute inset-0 bg-outline-variant top-1/2 -translate-y-1/2 h-[120%] -z-10 rounded-sm -skew-x-6 w-[110%] -left-[5%] border-2 border-on-background"></div>
+<h2 class="font-headline-md text-headline-md text-on-background relative z-10 px-sm text-center">Bebidas</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-lg justify-items-center">
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Refresco 1.75 L Pepsi</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$35</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Agua fresca 1 L</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$25</span>
+</div>
+<p class="font-body-sm text-[12px] leading-snug text-on-surface-variant mt-1">Sabores: jamaica, limón, horchata</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Extras -->
+<section class="mb-xl scroll-mt-24" id="extras">
+<div class="mb-lg relative inline-block mx-auto block">
+<div class="absolute inset-0 bg-surface-dim top-1/2 -translate-y-1/2 h-[120%] -z-10 rounded-sm -skew-x-6 w-[110%] -left-[5%] border-2 border-on-background"></div>
+<h2 class="font-headline-md text-headline-md text-on-background relative z-10 px-sm text-center">Extras</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-lg justify-items-center">
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Aderezo extra</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$10</span>
+</div>
+<p class="font-body-sm text-[12px] leading-snug text-on-surface-variant mt-1">Catsup, chipotle, ranch</p>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-xl border-2 border-on-background overflow-hidden flex flex-row group hover:shadow-[6px_6px_0px_0px_rgba(26,28,28,1)] transition-shadow duration-300">
+<div class="p-sm flex flex-col flex-1 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-[20px] leading-tight text-on-background">Ingrediente extra</h3>
+<span class="font-headline-sm text-[18px] text-primary ml-xs">$10</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ingredients List -->
+<section class="mt-xl p-md bg-surface-container rounded-xl border-2 border-on-background shadow-[4px_4px_0px_0px_rgba(26,28,28,1)] text-center mx-auto">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-sm">Lista de Ingredientes Disponibles</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+    Jamón, Salami, Pepperoni, Tocino, Salchicha, Carne molida, Chorizo, Piña, Champiñón, Pimiento morrón, Chile jalapeño, Jitomate, Atún, Aceitunas, Queso extra, Elote, Cebolla.
+</p>
+</section>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-on-background dark:bg-surface-container-lowest w-full mt-xl grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-gutter py-lg max-w-container-max mx-auto flat no shadows relative">
+<!-- Arched top border effect using a pseudo-element logic via extra div -->
+<div class="absolute -top-6 left-0 right-0 h-12 bg-on-background rounded-t-[100%] z-0 mx-4 md:mx-12"></div>
+<div class="relative z-10 flex flex-col gap-sm">
+<span class="font-headline-md text-secondary-fixed">Los Jarros Pizza</span>
+<p class="font-body-sm text-body-sm text-secondary-fixed dark:text-secondary opacity-80">&nbsp;Los Jarros Pizza Tonalá. El sabor de la tradición.
+            </p>
+</div>
+<div class="relative z-10 flex flex-col gap-sm md:col-span-2 md:items-end">
+<ul class="flex flex-col md:flex-row gap-md md:gap-lg">
+<li class=""><a class="text-surface-container-low opacity-80 hover:opacity-100 hover:text-secondary-container transition-colors font-label-bold text-label-bold" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Los+Jarros%2C+Av.+Malec%C3%B3n+61-A%2C+Plaza+Camichines%2C+Tonal%C3%A1%2C+Jalisco" rel="noopener noreferrer" target="_blank">Ubicación</a></li>
+<li class=""><span class="text-surface-container-low opacity-80 font-label-bold text-label-bold">Horarios: 1:00 PM - 9:45 PM</span></li>
+<li class=""></li>
+<li class=""></li>
+</ul>
+</div>
+</footer>
+<script>
+        // Smooth scrolling for sidebar links
+        document.querySelectorAll('aside nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+
+</body></html>
